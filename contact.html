@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Ljubica Luković</title>
+<meta name="description" content="Ljubica Luković: screenwriter, script consultant, script doctor and script translator based in Cologne.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">Ljubica Luković</a>
+<nav><a href="index.html"><span class="en">Home</span><span class="sr">Početna</span></a><a href="work.html"><span class="en">Work</span><span class="sr">Radovi</span></a><a href="contact.html" aria-current="page"><span class="en">Contact</span><span class="sr">Kontakt</span></a><button id="lang" type="button" aria-label="Switch language / Promeni jezik">SR</button></nav></div></header>
+<main><div class="wrap">
+<h1><span class="en">Contact</span><span class="sr">Kontakt</span></h1>
+<p class="en">For script consulting, doctoring, optimising, translation or pitch documents, send a message and I will reply as soon as I can.</p>
+<p class="sr">Za konsultacije, doktorisanje, optimizaciju i prevođenje scenarija ili pitch dokumenta, pošaljite poruku i odgovoriću vam što pre.</p>
+<form id="form" method="post" action="https://api.web3forms.com/submit">
+<input type="hidden" name="access_key" value="73cd61d6-1ab8-4202-a6b7-572425af305e">
+<input type="hidden" name="subject" value="New message from ljubicalukovic.com">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label><span class="en">Name</span><span class="sr">Ime</span><input name="name" autocomplete="name" required></label>
+<label><span class="en">Email</span><span class="sr">Email adresa</span><input type="email" name="email" autocomplete="email" required></label>
+<label><span class="en">Message</span><span class="sr">Poruka</span><textarea name="message" required></textarea></label>
+<button type="submit"><span class="en">Send message</span><span class="sr">Pošalji poruku</span></button>
+<p id="msg" role="status" aria-live="polite"></p>
+</form>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Ljubica Luković</span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
